@@ -1,0 +1,18 @@
+MDT
+MOVER (P,3), (P,1)
+ADD (P,3), (P,2)
+MOVEM (P,3), (P,1)
+MOVER (P,3), (P,1)
+ADD (P,3), (P,2)
+MOVEM (P,3), (P,1)
+MEND
+
+PNTAB for macro ONE
+1	  O
+2	  N
+3	  E
+
+PNTAB for macro TWO
+1	  T
+2	  W
+3	  O

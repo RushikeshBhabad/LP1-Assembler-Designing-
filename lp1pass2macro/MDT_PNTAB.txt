@@ -1,0 +1,26 @@
+MDT
+   1MOVER (P,3), (P,1)
+   2ADD (P,3), ='1'
+   3MOVER (P,4), (P,2)
+   4ADD (P,3), ='5'
+   5MEND
+   6MOVER (P,3), (P,1)
+   7MOVER (P,4), (P,2)
+   8ADD (P,3), ='15'
+   9ADD (P,4), ='10'
+  10MEND
+
+PNTAB for macro M1
+   Pos       Param
+     3           A
+     4           B
+     1           X
+     2           Y
+
+PNTAB for macro M2
+   Pos       Param
+     1           P
+     2           Q
+     3           U
+     4           V
+
